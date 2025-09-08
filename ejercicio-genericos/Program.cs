@@ -10,6 +10,18 @@ namespace ejercicio_genericos
     {
         static void Main(string[] args)
         {
+            /*
+            AlmacenEmpleados<Director> empleados = new AlmacenEmpleados<Director>(3);
+
+            empleados.Agregar(new Director(4500));
+            empleados.Agregar(new Director(4500));
+            empleados.Agregar(new Director(4500));
+            */
+            AlmacenEmpleados<Secretaria> empleados = new AlmacenEmpleados<Secretaria>(3);
+
+            empleados.Agregar(new Secretaria(4500));
+            empleados.Agregar(new Secretaria(4500));
+            empleados.Agregar(new Secretaria(4500));
         }
     }
 }

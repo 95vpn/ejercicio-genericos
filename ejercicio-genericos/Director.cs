@@ -17,7 +17,7 @@ namespace ejercicio_genericos
 
         public double GetSalario()
         {
-            throw new NotImplementedException();
+            return salario;
         }
     }
 }

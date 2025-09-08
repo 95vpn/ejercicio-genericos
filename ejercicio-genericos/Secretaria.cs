@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ejercicio_genericos
 {
-    public class Secretaria
+    public class Secretaria : IParaEmpleados
     {
         public Secretaria(double salario) 
         {
@@ -14,5 +14,10 @@ namespace ejercicio_genericos
         } 
 
         private double salario;
+
+        public double GetSalario()
+        {
+            return salario;
+        }
     }
 }
